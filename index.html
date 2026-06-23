@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <!-- SEO Meta Tags -->
+  <title>UMKM Digital Desa Parakanmanggu | Pemetaan & Penguatan Produk Unggulan</title>
+  <meta name="description" content="Platform digital pemetaan dan penguatan UMKM produk unggulan Desa Parakanmanggu, Kec. Parigi, Kab. Pangandaran. Program KKN berbasis digital untuk pemasaran produk melalui platform digital dan Lapak Desa.">
+  <meta name="keywords" content="UMKM Parakanmanggu, Produk Unggulan Desa, Lapak Desa, KKN Digital, Pangandaran, Gula Aren, Produk Lokal">
+  <meta name="author" content="Tim KKN Desa Parakanmanggu">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="UMKM Digital Desa Parakanmanggu">
+  <meta property="og:description" content="Platform digital pemetaan dan penguatan UMKM produk unggulan Desa Parakanmanggu, Pangandaran">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="KKN UMKM Digital Parakanmanggu">
+
+  <!-- Favicon -->
+  <link rel="icon" href="https://parakanmanggu.desa.id/desa/logo/favicon.ico">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVBAR
+       ============================================================ -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar-inner">
+      <a href="#" class="navbar-brand">
+        <img src="https://parakanmanggu.desa.id/desa/logo/Logokabpangandaran12__sid__GRB7NHU.png" alt="Logo Kabupaten Pangandaran">
+        <div class="brand-text">
+          <span class="brand-title">UMKM Digital Parakanmanggu</span>
+          <span class="brand-subtitle">Kec. Parigi, Kab. Pangandaran</span>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#tentang" class="nav-link">Tentang</a></li>
+        <li><a href="#potensi" class="nav-link">Potensi Desa</a></li>
+        <li><a href="#peta" class="nav-link">Peta UMKM</a></li>
+        <li><a href="#katalog" class="nav-link">Katalog</a></li>
+        <li><a href="#statistik" class="nav-link">Statistik</a></li>
+        <li><a href="#tim" class="nav-link">Tim</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <button id="dark-mode-toggle" title="Ganti Tema">
+          <span class="toggle-icon">🌙</span>
+        </button>
+        <a href="https://parakanmanggu.desa.id/lapak" target="_blank" rel="noopener" class="btn-lapak">
+          🛒 Lapak Desa
+        </a>
+        <button id="menu-toggle" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu">
+    <a href="#tentang" class="nav-link">📋 Tentang</a>
+    <a href="#potensi" class="nav-link">🌿 Potensi Desa</a>
+    <a href="#peta" class="nav-link">🗺️ Peta UMKM</a>
+    <a href="#katalog" class="nav-link">📦 Katalog Produk</a>
+    <a href="#statistik" class="nav-link">📊 Statistik</a>
+    <a href="#tim" class="nav-link">👥 Tim Pengelola</a>
+    <a href="https://parakanmanggu.desa.id/lapak" target="_blank" rel="noopener" class="nav-link">🛒 Lapak Desa</a>
+  </div>
+
+  <!-- ============================================================
+       HERO SECTION
+       ============================================================ -->
+  <section class="hero" id="beranda">
+    <div class="hero-content">
+      <div class="hero-badge">
+        🎓 Program KKN Desa Parakanmanggu 2026
+      </div>
+
+      <h1 class="hero-title">
+        Pemetaan & Penguatan<br>
+        <span class="highlight">UMKM Produk Unggulan Desa</span><br>
+        Berbasis Digital
+      </h1>
+
+      <p class="hero-subtitle">
+        Mendorong pertumbuhan ekonomi Desa Parakanmanggu melalui pendataan, pemetaan, dan pendampingan pemasaran produk UMKM
+        via platform digital dan Lapak Desa.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#katalog" class="btn-hero-primary">
+          🏪 Jelajahi Produk UMKM
+        </a>
+        <a href="#potensi" class="btn-hero-secondary">
+          🌿 Potensi Desa
+        </a>
+      </div>
+
+      <div class="hero-stats-bar">
+        <div class="hero-stat">
+          <span class="hero-stat-value">8+</span>
+          <span class="hero-stat-label">UMKM Terdata</span>
+        </div>
+        <div class="hero-stat">
+          <span class="hero-stat-value">4</span>
+          <span class="hero-stat-label">Kategori Produk</span>
+        </div>
+        <div class="hero-stat">
+          <span class="hero-stat-value">4</span>
+          <span class="hero-stat-label">Dusun Tercakup</span>
+        </div>
+        <div class="hero-stat">
+          <span class="hero-stat-value">8</span>
+          <span class="hero-stat-label">Minggu Program</span>
+        </div>
+      </div>
+    </div>
+
+    <a href="#tentang" class="scroll-indicator">⬇</a>
+  </section>
+
+  <!-- ============================================================
+       TENTANG PROGRAM
+       ============================================================ -->
+  <section id="tentang">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-content animate-on-scroll">
+          <div class="section-badge">📋 Tentang Program</div>
+          <h2>Membangun Ekosistem Digital UMKM Desa Parakanmanggu</h2>
+          <p>
+            Program KKN ini bertujuan untuk melakukan <strong>pendataan dan pemetaan UMKM</strong> desa secara menyeluruh, serta memberikan <strong>pendampingan pemasaran produk</strong> melalui platform digital dan Lapak Desa.
+          </p>
+          <p>
+            Desa Parakanmanggu, Kecamatan Parigi, Kabupaten Pangandaran memiliki beragam produk unggulan yang berpotensi untuk dikembangkan melalui pemasaran digital. Melalui program ini, kami mengidentifikasi, mendokumentasikan, dan mempromosikan setiap UMKM agar dapat menjangkau pasar yang lebih luas.
+          </p>
+
+          <div class="about-features">
+            <div class="about-feature">
+              <span class="about-feature-icon">📍</span>
+              <div>
+                <h4>Pemetaan Digital</h4>
+                <p>Lokasi UMKM dipetakan secara GPS di peta interaktif</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <span class="about-feature-icon">📱</span>
+              <div>
+                <h4>Pemasaran Online</h4>
+                <p>Integrasi dengan Lapak Desa & WhatsApp Business</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <span class="about-feature-icon">📸</span>
+              <div>
+                <h4>Dokumentasi Produk</h4>
+                <p>Foto profesional & deskripsi produk yang menarik</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <span class="about-feature-icon">🎓</span>
+              <div>
+                <h4>Pelatihan Warga</h4>
+                <p>Workshop digital marketing untuk pelaku UMKM</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-visual animate-on-scroll" style="--delay: 0.2s">
+          <div class="about-card-stack">
+            <div class="about-card-item">
+              <span class="card-emoji">🏘️</span>
+              <h4>Desa Parakanmanggu</h4>
+              <p>Kecamatan Parigi, Kabupaten Pangandaran, Jawa Barat. Desa dengan beragam potensi produk unggulan lokal.</p>
+            </div>
+            <div class="about-card-item">
+              <span class="card-emoji">🎯</span>
+              <h4>Target Program</h4>
+              <p>Seluruh pelaku UMKM di 4 dusun terdata dan terhubung dengan platform pemasaran digital.</p>
+            </div>
+            <div class="about-card-item">
+              <span class="card-emoji">🤝</span>
+              <h4>Kolaborasi</h4>
+              <p>Bersama Pemerintah Desa, BUMDes, dan masyarakat untuk membangun ekonomi desa yang berkelanjutan.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       POTENSI DESA
+       ============================================================ -->
+  <section id="potensi">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <div class="section-badge">🌿 Potensi Desa</div>
+        <h2 class="section-title">Potensi & Daya Beli Desa Parakanmanggu</h2>
+        <p class="section-desc">
+          Desa Parakanmanggu memiliki beragam potensi unggulan yang mendukung pertumbuhan ekonomi dan kualitas hidup masyarakat.
+        </p>
+      </div>
+
+      <div class="potensi-grid animate-on-scroll" style="--delay: 0.15s">
+        <div class="potensi-card">
+          <div class="potensi-icon">🏞️</div>
+          <h3>Desa Wisata</h3>
+          <p>Potensi wisata alam dan budaya yang dapat dikembangkan menjadi destinasi desa wisata unggulan.</p>
+        </div>
+        <div class="potensi-card">
+          <div class="potensi-icon">🌳</div>
+          <h3>Pelestarian Alam</h3>
+          <p>Upaya pelestarian lingkungan dan sumber daya alam untuk keberlangsungan ekosistem desa.</p>
+        </div>
+        <div class="potensi-card">
+          <div class="potensi-icon">🎭</div>
+          <h3>Seni Budaya</h3>
+          <p>Kekayaan seni dan budaya lokal yang menjadi identitas dan daya tarik Desa Parakanmanggu.</p>
+        </div>
+        <div class="potensi-card">
+          <div class="potensi-icon">💡</div>
+          <h3>Ekonomi Kreatif</h3>
+          <p>Pengembangan ekonomi kreatif berbasis kearifan lokal dan potensi sumber daya masyarakat.</p>
+        </div>
+        <div class="potensi-card">
+          <div class="potensi-icon">🌾</div>
+          <h3>Pertanian</h3>
+          <p>Sektor pertanian yang menjadi tulang punggung perekonomian warga desa.</p>
+        </div>
+        <div class="potensi-card">
+          <div class="potensi-icon">🐟</div>
+          <h3>Perikanan</h3>
+          <p>Potensi perikanan air tawar yang mendukung ketahanan pangan masyarakat desa.</p>
+        </div>
+        <div class="potensi-card">
+          <div class="potensi-icon">🐄</div>
+          <h3>Peternakan</h3>
+          <p>Usaha peternakan masyarakat yang berkontribusi pada pendapatan dan ekonomi desa.</p>
+        </div>
+        <div class="potensi-card">
+          <div class="potensi-icon">🍽️</div>
+          <h3>Wisata Kuliner</h3>
+          <p>Ragam kuliner khas desa yang dapat menjadi daya tarik wisatawan dan oleh-oleh unggulan.</p>
+        </div>
+        <div class="potensi-card">
+          <div class="potensi-icon">🏔️</div>
+          <h3>Wisata Alam</h3>
+          <p>Keindahan alam pegunungan, sungai, dan panorama yang memesona di Desa Parakanmanggu.</p>
+        </div>
+        <div class="potensi-card">
+          <div class="potensi-icon">🕌</div>
+          <h3>Wisata Religi</h3>
+          <p>Tempat-tempat ibadah bersejarah dan kegiatan keagamaan yang menjadi destinasi wisata religi.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PETA UMKM INTERAKTIF
+       ============================================================ -->
+  <section id="peta">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <div class="section-badge">🗺️ Peta Interaktif</div>
+        <h2 class="section-title">Sebaran UMKM Desa Parakanmanggu</h2>
+        <p class="section-desc">
+          Peta lokasi seluruh UMKM yang sudah terdata. Klik marker untuk melihat detail produk dan menghubungi penjual.
+        </p>
+      </div>
+
+      <div class="map-wrapper animate-on-scroll" style="--delay: 0.15s">
+        <div id="peta-umkm"></div>
+      </div>
+
+      <div class="map-legend animate-on-scroll" style="--delay: 0.25s">
+        <div class="legend-item">
+          <span class="legend-dot" style="background: #e74c3c;"></span>
+          <span>Makanan & Minuman</span>
+        </div>
+        <div class="legend-item">
+          <span class="legend-dot" style="background: #9b59b6;"></span>
+          <span>Kerajinan</span>
+        </div>
+        <div class="legend-item">
+          <span class="legend-dot" style="background: #27ae60;"></span>
+          <span>Pertanian</span>
+        </div>
+        <div class="legend-item">
+          <span class="legend-dot" style="background: #f39c12;"></span>
+          <span>Obat Herbal</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       KATALOG PRODUK UNGGULAN
+       ============================================================ -->
+  <section id="katalog">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <div class="section-badge">📦 Katalog Produk</div>
+        <h2 class="section-title">Produk Unggulan Desa Parakanmanggu</h2>
+        <p class="section-desc">
+          Temukan beragam produk unggulan lokal dari para pelaku UMKM Desa Parakanmanggu. Pesan langsung via WhatsApp!
+        </p>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="filter-container animate-on-scroll" style="--delay: 0.1s">
+        <button class="filter-btn active" data-kategori="semua">🏪 Semua</button>
+        <button class="filter-btn" data-kategori="makanan">🍽️ Makanan & Minuman</button>
+        <button class="filter-btn" data-kategori="kerajinan">🎨 Kerajinan</button>
+        <button class="filter-btn" data-kategori="pertanian">🌾 Pertanian</button>
+        <button class="filter-btn" data-kategori="herbal">🌿 Obat Herbal</button>
+      </div>
+
+      <!-- Product Grid -->
+      <div id="katalog-container">
+        <!-- Rendered by app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       STATISTIK UMKM
+       ============================================================ -->
+  <section id="statistik">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <div class="section-badge">📊 Statistik</div>
+        <h2 class="section-title">Data UMKM Desa Parakanmanggu</h2>
+        <p class="section-desc">
+          Ringkasan data hasil pendataan dan pemetaan UMKM selama program KKN berlangsung.
+        </p>
+      </div>
+
+      <div id="statistik-container">
+        <!-- Rendered by app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       INTEGRASI LAPAK DESA
+       ============================================================ -->
+  <section id="integrasi">
+    <div class="container">
+      <div class="cta-box animate-on-scroll">
+        <span class="cta-icon">🛒</span>
+        <h2>Kunjungi Lapak Desa Parakanmanggu</h2>
+        <p>
+          Platform ini terintegrasi dengan Lapak Desa di website resmi Desa Parakanmanggu. Belanja produk lokal langsung dari warga desa!
+        </p>
+        <div class="cta-buttons">
+          <a href="https://parakanmanggu.desa.id/lapak" target="_blank" rel="noopener" class="btn-cta-primary">
+            🛒 Buka Lapak Desa
+          </a>
+          <a href="https://parakanmanggu.desa.id" target="_blank" rel="noopener" class="btn-cta-secondary">
+            🏠 Website Desa
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TIM PENGELOLA
+       ============================================================ -->
+  <section id="tim">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <div class="section-badge">👥 Tim Pengelola</div>
+        <h2 class="section-title">Tim KKN UNS 207 Parakanmanggu</h2>
+        <p class="section-desc">
+          Mahasiswa Universitas Sebelas Maret yang terlibat dalam program pemetaan dan penguatan UMKM Desa Parakanmanggu.
+        </p>
+      </div>
+
+      <div class="tim-grid animate-on-scroll" style="--delay: 0.1s">
+        <div class="tim-card">
+          <div class="tim-foto">
+            <div class="tim-foto-placeholder">👤</div>
+          </div>
+          <h4 class="tim-nama">Abil Waqash</h4>
+        </div>
+        <div class="tim-card">
+          <div class="tim-foto">
+            <div class="tim-foto-placeholder">👤</div>
+          </div>
+          <h4 class="tim-nama">Vincentius Glory Adi Wijaya</h4>
+        </div>
+        <div class="tim-card">
+          <div class="tim-foto">
+            <div class="tim-foto-placeholder">👤</div>
+          </div>
+          <h4 class="tim-nama">Aurellia Farah Anshori Putri</h4>
+        </div>
+        <div class="tim-card">
+          <div class="tim-foto">
+            <div class="tim-foto-placeholder">👤</div>
+          </div>
+          <h4 class="tim-nama">Windi Azzahra Nabila</h4>
+        </div>
+        <div class="tim-card">
+          <div class="tim-foto">
+            <div class="tim-foto-placeholder">👤</div>
+          </div>
+          <h4 class="tim-nama">Fricella Naura Santana</h4>
+        </div>
+        <div class="tim-card">
+          <div class="tim-foto">
+            <div class="tim-foto-placeholder">👤</div>
+          </div>
+          <h4 class="tim-nama">Puspa Dwi Wulandari</h4>
+        </div>
+        <div class="tim-card">
+          <div class="tim-foto">
+            <div class="tim-foto-placeholder">👤</div>
+          </div>
+          <h4 class="tim-nama">Lidia Dwi Esti</h4>
+        </div>
+        <div class="tim-card">
+          <div class="tim-foto">
+            <div class="tim-foto-placeholder">👤</div>
+          </div>
+          <h4 class="tim-nama">Hana Rifa Hamidah</h4>
+        </div>
+        <div class="tim-card">
+          <div class="tim-foto">
+            <div class="tim-foto-placeholder">👤</div>
+          </div>
+          <h4 class="tim-nama">Arsyanda Nabila Hasna Arisa</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="https://parakanmanggu.desa.id/desa/logo/Logokabpangandaran12__sid__GRB7NHU.png" alt="Logo Desa Parakanmanggu">
+          <p>
+            Platform digital pemetaan dan penguatan UMKM produk unggulan Desa Parakanmanggu, Kec. Parigi, Kab. Pangandaran — dibuat oleh Tim KKN 2026.
+          </p>
+        </div>
+
+        <div>
+          <h4>Navigasi</h4>
+          <ul class="footer-links">
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#tentang">Tentang Program</a></li>
+            <li><a href="#potensi">Potensi Desa</a></li>
+            <li><a href="#peta">Peta UMKM</a></li>
+            <li><a href="#katalog">Katalog Produk</a></li>
+            <li><a href="#tim">Tim Pengelola</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Link Terkait</h4>
+          <ul class="footer-links">
+            <li><a href="https://parakanmanggu.desa.id" target="_blank" rel="noopener">Website Desa</a></li>
+            <li><a href="https://parakanmanggu.desa.id/lapak" target="_blank" rel="noopener">Lapak Desa</a></li>
+            <li><a href="https://parakanmanggu.desa.id/peta" target="_blank" rel="noopener">Peta Desa</a></li>
+            <li><a href="https://parakanmanggu.desa.id/galeri" target="_blank" rel="noopener">Galeri Desa</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h4>Kontak</h4>
+          <p>📍 Desa Parakanmanggu, Kec. Parigi, Kab. Pangandaran, Jawa Barat</p>
+          <p>📧 pemdesparakanmanggu2023@gmail.com</p>
+          <p>🌐 <a href="https://parakanmanggu.desa.id" target="_blank" rel="noopener" style="color: var(--secondary-light);">parakanmanggu.desa.id</a></p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>
+          © 2026 Tim KKN Desa Parakanmanggu — Program <strong>Pemetaan dan Penguatan UMKM Produk Unggulan Desa Berbasis Digital</strong>
+          <br>
+          Terintegrasi dengan <a href="https://parakanmanggu.desa.id" target="_blank" rel="noopener">Website Resmi Desa Parakanmanggu</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       SCRIPTS
+       ============================================================ -->
+  <!-- Leaflet JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+
+  <!-- App Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/map.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+</html>
